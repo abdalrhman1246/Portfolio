@@ -1,0 +1,180 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.header{
+
+    padding: 20px;
+    
+    text-align: center;
+    background-color: #333;
+    color: whitesmoke;
+}
+.header__title{
+    font-size: 24px;
+}
+.header__nav-list{
+    margin-top: 20px;
+}
+.nav-list{
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    justify-content: center;
+    gap: 20px;
+    color: white;
+    
+}
+.nav-list__link{
+    
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    color: white;
+    
+}
+.nav-list__link--active{
+    color: rgb(207, 145, 30);
+}
+.main{
+    padding: 40px;
+}
+.about__title , .portfolio__title , .contact__title{
+    font-size: 24px;
+    padding: 30px 0;
+}
+.about__text{
+    margin-bottom: 20px;
+
+    font-style: oblique;
+}
+.portfolio__cards{
+    display: flex;
+    margin-top: 10px;
+    gap: 10px;
+
+}
+.project{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    margin-bottom: 10px;
+    padding: 20px;
+    margin: 20px;
+    gap: 30px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    transition: all 0.5s ease-in-out;
+    
+    
+}
+.project:hover{
+    background-color: #333;
+    color: white;
+    transform: scale(1.05);
+}
+
+.project__img{
+    width: 100%;
+    max-width: 400px;
+}
+.project__title{
+    text-align: center;
+    font-size: 24px;
+    font-style: oblique;
+}
+.project__text{
+    text-align: center;
+    font-size: 18px;
+    font-style: oblique;
+}
+.project__button{
+    width: 70px;
+    height: 40px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    background-color: #333;
+    color: white;
+    opacity: 0.9;
+    transition: all 0.5s ease-in-out;
+}
+.project__button:hover{
+    opacity: 1;
+    transform: scale(1.1);
+
+}
+
+.contact__form{
+    padding: 30px;
+}
+.contact__label{
+    display: block;
+    padding: 10px 0;
+    font-weight: bold;
+}
+.contact__input , .contact__textarea{
+    width: 500px;
+    height: 35px;
+    resize: none;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    font-size: 16px;
+    font-style: oblique;
+    
+    transition: all 0.5s ease-in-out;
+    
+}
+.contact__input, .contact__textarea:focus{
+    outline: none;
+
+}
+.contact__textarea:hover{
+    transform: scale(1.05);
+    height: 50px;
+}
+.contact__input:hover{
+    transform: scale(1.05);
+}
+.contact__submit{
+    width: 100px;
+    height: 40px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    background-color: #045823;
+    color: aliceblue;
+    lighting-color: rgb(218, 123, 0);
+    transition: all 0.5s ease-in-out;
+
+}
+.contact__submit:hover{
+    transform: scale(1.05);
+    
+}
+
+.footer{
+    background-color: #333;
+    color: whitesmoke;
+    text-align: center;
+    padding: 10px 0;
+    
+}
+
+@media screen and (max-width: 900px) {
+    .portfolio__cards{
+        flex-direction: column;
+
+    }
+    
+    
+}
+
+/* ###aboudejamal80880 */
